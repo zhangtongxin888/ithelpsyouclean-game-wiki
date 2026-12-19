@@ -1,0 +1,173 @@
+{
+ "gamePasses": [
+  {
+   "id": 2098579494,
+   "productId": 3737056681,
+   "name": "Princess Vacuum, forever",
+   "isForSale": true,
+   "price": 299,
+   "userBasePriceInRobux": 299,
+   "priceDiscountDetails": [],
+   "isOwned": false,
+   "creator": {
+    "creatorType": "Group",
+    "creatorId": 367329007,
+    "name": "Bucephalus",
+    "deprecatedId": 11642532000
+   },
+   "displayName": "Princess Vacuum, forever",
+   "displayDescription": "Princess Vacuum in your hand in every run, from the start. She pulls things in from far away, and your basket holds more.",
+   "displayIconImageAssetId": 139085761291231,
+   "created": "2026-11-27T19:17:16.73Z",
+   "updated": "2026-12-05T17:54:24.693Z"
+  },
+  {
+   "id": 2098196255,
+   "productId": 3737569764,
+   "name": "The infinite basket",
+   "isForSale": true,
+   "price": 99,
+   "userBasePriceInRobux": 99,
+   "priceDiscountDetails": [],
+   "isOwned": false,
+   "creator": {
+    "creatorType": "Group",
+    "creatorId": 367329007,
+    "name": "Bucephalus",
+    "deprecatedId": 11642532000
+   },
+   "displayName": "The infinite basket",
+   "displayDescription": "Your basket never fills. Every run, forever.",
+   "displayIconImageAssetId": 111412182220745,
+   "created": "2026-11-29T15:00:54.28Z",
+   "updated": "2026-12-14T01:54:22.685Z"
+  },
+  {
+   "id": 2098436235,
+   "productId": 3737569770,
+   "name": "2x Bows",
+   "isForSale": true,
+   "price": 99,
+   "userBasePriceInRobux": 99,
+   "priceDiscountDetails": [],
+   "isOwned": false,
+   "creator": {
+    "creatorType": "Group",
+    "creatorId": 367329007,
+    "name": "Bucephalus",
+    "deprecatedId": 11642532000
+   },
+   "displayName": "2x Bows",
+   "displayDescription": "Every Bow you earn counts twice. Bows buy hoovers at Samara's stall. Forever.",
+   "displayIconImageAssetId": 79069397543488,
+   "created": "2026-11-29T15:00:56.095Z",
+   "updated": "2026-12-05T17:54:51.017Z"
+  },
+  {
+   "id": 2098988132,
+   "productId": 3737569767,
+   "name": "The helper",
+   "isForSale": false,
+   "price": null,
+   "userBasePriceInRobux": 0,
+   "priceDiscountDetails": [],
+   "isOwned": false,
+   "creator": {
+    "creatorType": "Group",
+    "creatorId": 367329007,
+    "name": "Bucephalus",
+    "deprecatedId": 11642532000
+   },
+   "displayName": "The helper",
+   "displayDescription": "A quiet girl in a nightdress follows you and puts things away behind you while you look away. Every run, forever.",
+   "displayIconImageAssetId": 88899094076174,
+   "created": "2026-11-29T15:00:55.204Z",
+   "updated": "2026-11-29T22:23:47.893Z"
+  },
+  {
+   "id": 2099666090,
+   "productId": 3737569724,
+   "name": "The bat, forever",
+   "isForSale": false,
+   "price": null,
+   "userBasePriceInRobux": 0,
+   "priceDiscountDetails": [],
+   "isOwned": false,
+   "creator": {
+    "creatorType": "Group",
+    "creatorId": 367329007,
+    "name": "Bucephalus",
+    "deprecatedId": 11642532000
+   },
+   "displayName": "The bat, forever",
+   "displayDescription": "The bat is yours every run, from the dark room's door on. Its wide reach catches things at your sides too.",
+   "displayIconImageAssetId": 91787312758283,
+   "created": "2026-11-29T15:00:39.4Z",
+   "updated": "2026-12-05T19:08:54.484Z"
+  },
+  {
+   "id": 2100812125,
+   "productId": 3737569720,
+   "name": "The jellyfish, forever",
+   "isForSale": false,
+   "price": null,
+   "userBasePriceInRobux": 0,
+   "priceDiscountDetails": [],
+   "isOwned": false,
+   "creator": {
+    "creatorType": "Group",
+    "creatorId": 367329007,
+    "name": "Bucephalus",
+    "deprecatedId": 11642532000
+   },
+   "displayName": "The jellyfish, forever",
+   "displayDescription": "The jellyfish is yours every run, from the party room's door on. Every few seconds, everything around you hops in.",
+   "displayIconImageAssetId": 132884268384096,
+   "created": "2026-11-29T15:00:38.363Z",
+   "updated": "2026-12-05T19:08:53.625Z"
+  },
+  {
+   "id": 2099318115,
+   "productId": 3737569716,
+   "name": "The butterfly, forever",
+   "isForSale": false,
+   "price": null,
+   "userBasePriceInRobux": 0,
+   "priceDiscountDetails": [],
+   "isOwned": false,
+   "creator": {
+    "creatorType": "Group",
+    "creatorId": 367329007,
+    "name": "Bucephalus",
+    "deprecatedId": 11642532000
+   },
+   "displayName": "The butterfly, forever",
+   "displayDescription": "The butterfly is yours every run, from the nursery's door on. Things stream in while you walk at full speed.",
+   "displayIconImageAssetId": 73950065059413,
+   "created": "2026-11-29T15:00:37.278Z",
+   "updated": "2026-12-05T19:08:52.804Z"
+  },
+  {
+   "id": 2099936224,
+   "productId": 3737569641,
+   "name": "The black cat, forever",
+   "isForSale": false,
+   "price": null,
+   "userBasePriceInRobux": 0,
+   "priceDiscountDetails": [],
+   "isOwned": false,
+   "creator": {
+    "creatorType": "Group",
+    "creatorId": 367329007,
+    "name": "Bucephalus",
+    "deprecatedId": 11642532000
+   },
+   "displayName": "The black cat, forever",
+   "displayDescription": "The black cat is yours every run, from the kitchen's door on. Hold it down and things stream in, a whole strip at a time.",
+   "displayIconImageAssetId": 133998033403814,
+   "created": "2026-11-29T15:00:09.911Z",
+   "updated": "2026-12-05T19:08:51.985Z"
+  }
+ ],
+ "nextPageToken": ""
+}

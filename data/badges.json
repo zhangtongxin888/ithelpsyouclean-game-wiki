@@ -1,0 +1,51 @@
+{
+ "kind": "badges",
+ "label": "Badges",
+ "checked": "2026-12-18",
+ "columns": [
+  {
+   "key": "description",
+   "label": "How to earn"
+  },
+  {
+   "key": "awarded",
+   "label": "Times awarded"
+  },
+  {
+   "key": "awarded_past_day",
+   "label": "Awarded yesterday"
+  }
+ ],
+ "items": [
+  {
+   "id": "you-stayed",
+   "name": "You stayed",
+   "description": "You stayed in the house. One of two endings.",
+   "awarded": 155116,
+   "awarded_past_day": 13798,
+   "created": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/830023267805746",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "you-woke-up",
+   "name": "You woke up",
+   "description": "You let go and woke up. One of two endings.",
+   "awarded": 238340,
+   "awarded_past_day": 20829,
+   "created": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/badges/3049151620929959",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  }
+ ]
+}

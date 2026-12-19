@@ -1,0 +1,109 @@
+{
+  "name": "IT HELPS YOU CLEAN Wiki",
+  "game": "IT HELPS YOU CLEAN",
+  "platform": "Roblox",
+  "base_url": "https://ithelpsyouclean-game.wiki",
+  "lang": "en",
+  "updated": "2026-12-18",
+  "tagline": "Independent Roblox guide to Bucephalus's uncanny cleaning survival game: active codes, 0%–100% walkthrough, rooms, monsters, vacuums, game passes, and both endings.",
+  "theme": {
+    "preset": "ink",
+    "colors": {
+      "accent": "#e26d9b",
+      "accent_ink": "#ffffff",
+      "accent2": "#7d5ba6",
+      "link": "#f08cb4"
+    },
+    "fonts": {
+      "display": "cinzel",
+      "body": "inter"
+    }
+  },
+  "logo": "assets/roblox/icon.png",
+  "hero": {
+    "image": "assets/roblox/thumb-1.png",
+    "image_alt": "IT HELPS YOU CLEAN Roblox atmospheric house and cleaning survival scene",
+    "layout": "overlay",
+    "quote": "Wake from the Long Sleep, clean every room to 100%, survive the house's threats, and choose whether to wake up or stay.",
+    "badges": [
+      {
+        "auto": "playing"
+      },
+      {
+        "auto": "visits"
+      },
+      {
+        "auto": "like_ratio"
+      },
+      {
+        "auto": "updated"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Active Codes",
+        "url": "/codes/"
+      },
+      {
+        "label": "0%–100% Walkthrough",
+        "url": "/walkthrough/"
+      },
+      {
+        "label": "Both Endings",
+        "url": "/endings/"
+      },
+      {
+        "label": "Monsters & Rules",
+        "url": "/monsters/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "start",
+      "label": "Start Here",
+      "blurb": "Active codes (LEO, INK), beginner survival loop, 0%–100% walkthrough, updates, and official Roblox links.",
+      "image": "assets/roblox/thumb-2.png"
+    },
+    {
+      "id": "house",
+      "label": "Rooms & Monsters",
+      "blurb": "All 12 rooms in progression order, entity survival rules, and both ending badges.",
+      "image": "assets/roblox/thumb-3.png"
+    },
+    {
+      "id": "gear",
+      "label": "Vacuums & Upgrades",
+      "blurb": "Hoover progression, Samara's Bows stall upgrades, and all 8 official Roblox game passes.",
+      "image": "assets/roblox/thumb-4.png"
+    },
+    {
+      "id": "mechanics",
+      "label": "Controls, Badges & FAQ",
+      "blurb": "Controls, Hungry Machine puzzles, healing, official badges table, and common questions.",
+      "image": "assets/roblox/thumb-5.png"
+    }
+  ],
+  "home": {
+    "popular": [
+      "/codes/",
+      "/walkthrough/",
+      "/endings/",
+      "/monsters/",
+      "/rooms/",
+      "/vacuums-and-upgrades/",
+      "/game-passes/",
+      "/beginner-guide/",
+      "/controls-and-puzzles/",
+      "/badges/"
+    ]
+  },
+  "autolink": {
+    "enabled": true,
+    "max": 8,
+    "exclude": [
+      "Roblox",
+      "Bucephalus"
+    ]
+  }
+}

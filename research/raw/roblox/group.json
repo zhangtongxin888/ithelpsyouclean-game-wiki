@@ -1,0 +1,27 @@
+{
+ "id": 367329007,
+ "name": "Bucephalus",
+ "description": "I am indebted to my father for living, but to my teacher for living well.",
+ "owner": {
+  "hasVerifiedBadge": true,
+  "userId": 2747388733,
+  "username": "mustachrollo",
+  "displayName": "Musta"
+ },
+ "shout": null,
+ "memberCount": 25734,
+ "isBuildersClubOnly": false,
+ "publicEntryAllowed": true,
+ "hasVerifiedBadge": false,
+ "hasSocialModules": true,
+ "communityTier": {
+  "groupId": 367329007,
+  "currentTier": 3,
+  "previousTier": 2,
+  "tierUpdatedTime": "2026-12-13T00:06:41.656Z",
+  "lastEvaluatedTime": "2026-12-13T00:06:41.656Z",
+  "capabilities": {
+   "isEligibleForUnrestrictedMessages": false
+  }
+ }
+}

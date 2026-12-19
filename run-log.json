@@ -1,0 +1,13 @@
+{
+  "project": "ithelpsyouclean-game-wiki",
+  "game": "IT HELPS YOU CLEAN",
+  "platform": "Roblox",
+  "domain": "ithelpsyouclean-game.wiki",
+  "toolkit": "game-wiki-site-builder 0.2.0",
+  "runner": "上站 (Grok Bot executor)",
+  "date": "2026-12-18",
+  "ad_group": "D6",
+  "ad_planned_on": "2026-12-24",
+  "pages_sitemap": 16,
+  "check_py": "PASS"
+}

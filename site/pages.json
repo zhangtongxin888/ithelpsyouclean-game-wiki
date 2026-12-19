@@ -1,0 +1,199 @@
+[
+  {
+    "url": "/",
+    "type": "home",
+    "query": [
+      "IT HELPS YOU CLEAN",
+      "IT HELPS YOU CLEAN wiki",
+      "IT HELPS YOU CLEAN roblox guide"
+    ]
+  },
+  {
+    "url": "/codes/",
+    "type": "codes",
+    "section": "start",
+    "nav": "Codes",
+    "aliases": [
+      "active codes",
+      "redeem codes"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN codes",
+      "IT HELPS YOU CLEAN roblox codes"
+    ]
+  },
+  {
+    "url": "/walkthrough/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Walkthrough",
+    "aliases": [
+      "0% to 100%",
+      "full walkthrough"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN walkthrough",
+      "how to beat IT HELPS YOU CLEAN"
+    ]
+  },
+  {
+    "url": "/beginner-guide/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Beginner Guide",
+    "aliases": [
+      "how to play",
+      "tips"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN beginner guide",
+      "how to play IT HELPS YOU CLEAN"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "type": "updates",
+    "section": "start",
+    "nav": "Updates",
+    "query": [
+      "IT HELPS YOU CLEAN updates",
+      "IT HELPS YOU CLEAN patch notes"
+    ]
+  },
+  {
+    "url": "/links/",
+    "type": "links",
+    "section": "start",
+    "nav": "Official Links",
+    "query": [
+      "IT HELPS YOU CLEAN roblox link",
+      "Bucephalus roblox group"
+    ]
+  },
+  {
+    "url": "/rooms/",
+    "type": "hub",
+    "section": "house",
+    "nav": "Rooms",
+    "aliases": [
+      "room list",
+      "unlock order"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN rooms",
+      "IT HELPS YOU CLEAN room checklist"
+    ]
+  },
+  {
+    "url": "/monsters/",
+    "type": "hub",
+    "section": "house",
+    "nav": "Monsters & Allies",
+    "aliases": [
+      "entities",
+      "Hat Man",
+      "Party Room Cat",
+      "Leah",
+      "Samara"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN monsters",
+      "IT HELPS YOU CLEAN entities"
+    ]
+  },
+  {
+    "url": "/endings/",
+    "type": "guide",
+    "section": "house",
+    "nav": "Endings",
+    "aliases": [
+      "You woke up",
+      "You stayed",
+      "good ending",
+      "bad ending"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN endings",
+      "how to get You woke up ending"
+    ]
+  },
+  {
+    "url": "/vacuums-and-upgrades/",
+    "type": "guide",
+    "section": "gear",
+    "nav": "Vacuums & Upgrades",
+    "aliases": [
+      "hoovers",
+      "Samara's stall",
+      "Bows",
+      "Princess Vacuum"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN vacuums",
+      "IT HELPS YOU CLEAN best hoover"
+    ]
+  },
+  {
+    "url": "/game-passes/",
+    "type": "guide",
+    "section": "gear",
+    "nav": "Game Passes",
+    "aliases": [
+      "Robux passes",
+      "infinite basket",
+      "2x Bows"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN game passes",
+      "IT HELPS YOU CLEAN Princess Vacuum"
+    ]
+  },
+  {
+    "url": "/controls-and-puzzles/",
+    "type": "guide",
+    "section": "mechanics",
+    "nav": "Controls & Puzzles",
+    "aliases": [
+      "Hungry Machine",
+      "Warm Milk",
+      "Dreamer Log"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN controls",
+      "IT HELPS YOU CLEAN puzzles"
+    ]
+  },
+  {
+    "url": "/badges/",
+    "type": "hub",
+    "section": "mechanics",
+    "nav": "Badges",
+    "aliases": [
+      "ending badges"
+    ],
+    "query": [
+      "IT HELPS YOU CLEAN badges",
+      "IT HELPS YOU CLEAN roblox badges"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "type": "guide",
+    "section": "mechanics",
+    "nav": "FAQ",
+    "query": [
+      "IT HELPS YOU CLEAN FAQ",
+      "is IT HELPS YOU CLEAN scary"
+    ]
+  },
+  {
+    "url": "/privacy/",
+    "type": "legal",
+    "nav": "Privacy"
+  },
+  {
+    "url": "/terms/",
+    "type": "legal",
+    "nav": "Terms"
+  }
+]

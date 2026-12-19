@@ -1,0 +1,129 @@
+{
+ "kind": "passes",
+ "label": "Game passes",
+ "checked": "2026-12-18",
+ "columns": [
+  {
+   "key": "price",
+   "label": "Robux"
+  },
+  {
+   "key": "description",
+   "label": "What it does"
+  }
+ ],
+ "items": [
+  {
+   "id": "princess-vacuum-forever",
+   "name": "Princess Vacuum, forever",
+   "price": 299,
+   "for_sale": true,
+   "description": "Princess Vacuum in your hand in every run, from the start. She pulls things in from far away, and your basket holds more.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/107284518205215",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "the-infinite-basket",
+   "name": "The infinite basket",
+   "price": 99,
+   "for_sale": true,
+   "description": "Your basket never fills. Every run, forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/107284518205215",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "2x-bows",
+   "name": "2x Bows",
+   "price": 99,
+   "for_sale": true,
+   "description": "Every Bow you earn counts twice. Bows buy hoovers at Samara's stall. Forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/107284518205215",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "the-helper",
+   "name": "The helper",
+   "price": null,
+   "for_sale": false,
+   "description": "A quiet girl in a nightdress follows you and puts things away behind you while you look away. Every run, forever.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/107284518205215",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "the-bat-forever",
+   "name": "The bat, forever",
+   "price": null,
+   "for_sale": false,
+   "description": "The bat is yours every run, from the dark room's door on. Its wide reach catches things at your sides too.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/107284518205215",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "the-jellyfish-forever",
+   "name": "The jellyfish, forever",
+   "price": null,
+   "for_sale": false,
+   "description": "The jellyfish is yours every run, from the party room's door on. Every few seconds, everything around you hops in.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/107284518205215",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "the-butterfly-forever",
+   "name": "The butterfly, forever",
+   "price": null,
+   "for_sale": false,
+   "description": "The butterfly is yours every run, from the nursery's door on. Things stream in while you walk at full speed.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/107284518205215",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  },
+  {
+   "id": "the-black-cat-forever",
+   "name": "The black cat, forever",
+   "price": null,
+   "for_sale": false,
+   "description": "The black cat is yours every run, from the kitchen's door on. Hold it down and things stream in, a whole strip at a time.",
+   "sources": [
+    {
+     "url": "https://www.roblox.com/games/107284518205215",
+     "seen": "2026-12-18",
+     "status": "已确认"
+    }
+   ]
+  }
+ ]
+}

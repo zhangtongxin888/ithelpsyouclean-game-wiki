@@ -1,0 +1,44 @@
+[
+  {
+    "query": "it helps you clean codes",
+    "intent": "兑换码",
+    "source": "google-suggest + destructoid + mrguider",
+    "priority": 1
+  },
+  {
+    "query": "it helps you clean roblox ending",
+    "intent": "操作",
+    "source": "google-suggest + roblox-badges",
+    "priority": 1
+  },
+  {
+    "query": "it helps you clean walkthrough",
+    "intent": "进度",
+    "source": "search-serp",
+    "priority": 1
+  },
+  {
+    "query": "it helps you clean monsters",
+    "intent": "查表",
+    "source": "search-serp",
+    "priority": 2
+  },
+  {
+    "query": "it helps you clean rooms",
+    "intent": "查表",
+    "source": "search-serp",
+    "priority": 2
+  },
+  {
+    "query": "it helps you clean vacuums",
+    "intent": "排名",
+    "source": "roblox-passes + search-serp",
+    "priority": 2
+  },
+  {
+    "query": "it helps you clean game passes",
+    "intent": "购买决策",
+    "source": "roblox-api",
+    "priority": 3
+  }
+]

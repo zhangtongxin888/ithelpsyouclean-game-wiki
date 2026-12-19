@@ -1,0 +1,118 @@
+{
+ "pages": [
+  {
+   "url": "/",
+   "type": "home",
+   "words": 335,
+   "links": 8,
+   "tables": 0
+  },
+  {
+   "url": "/codes/",
+   "type": "codes",
+   "words": 243,
+   "links": 3,
+   "tables": 1
+  },
+  {
+   "url": "/walkthrough/",
+   "type": "guide",
+   "words": 517,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/beginner-guide/",
+   "type": "guide",
+   "words": 322,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/updates/",
+   "type": "updates",
+   "words": 158,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/links/",
+   "type": "links",
+   "words": 245,
+   "links": 7,
+   "tables": 0
+  },
+  {
+   "url": "/rooms/",
+   "type": "hub",
+   "words": 391,
+   "links": 4,
+   "tables": 1
+  },
+  {
+   "url": "/monsters/",
+   "type": "hub",
+   "words": 371,
+   "links": 4,
+   "tables": 1
+  },
+  {
+   "url": "/endings/",
+   "type": "guide",
+   "words": 451,
+   "links": 7,
+   "tables": 1
+  },
+  {
+   "url": "/vacuums-and-upgrades/",
+   "type": "guide",
+   "words": 344,
+   "links": 3,
+   "tables": 1
+  },
+  {
+   "url": "/game-passes/",
+   "type": "guide",
+   "words": 393,
+   "links": 3,
+   "tables": 1
+  },
+  {
+   "url": "/controls-and-puzzles/",
+   "type": "guide",
+   "words": 396,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/badges/",
+   "type": "hub",
+   "words": 382,
+   "links": 9,
+   "tables": 1
+  },
+  {
+   "url": "/faq/",
+   "type": "guide",
+   "words": 432,
+   "links": 9,
+   "tables": 0
+  },
+  {
+   "url": "/privacy/",
+   "type": "legal",
+   "words": 136,
+   "links": 0,
+   "tables": 0
+  },
+  {
+   "url": "/terms/",
+   "type": "legal",
+   "words": 105,
+   "links": 0,
+   "tables": 0
+  }
+ ],
+ "planned_not_written": [],
+ "warnings": []
+}

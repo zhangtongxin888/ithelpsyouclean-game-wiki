@@ -1,0 +1,45 @@
+{
+ "data": [
+  {
+   "id": 10778936476,
+   "rootPlaceId": 107284518205215,
+   "name": "IT HELPS YOU CLEAN",
+   "description": "oh. you're new.\nyou stayed in bed too long, didn't you? it happens to a lot of people now.\nthey call it the long sleep.\n\nit's alright. i'll help you tidy up.\nthere's a lot to tidy.\n\nyou can go home when it's clean.\nor you could stay. i'd like that.",
+   "sourceName": null,
+   "sourceDescription": null,
+   "creator": {
+    "id": 367329007,
+    "name": "Bucephalus",
+    "type": "Group",
+    "isRNVAccount": false,
+    "hasVerifiedBadge": false
+   },
+   "price": null,
+   "allowedGearGenres": [
+    "All"
+   ],
+   "allowedGearCategories": [],
+   "isGenreEnforced": false,
+   "copyingAllowed": false,
+   "playing": 4282,
+   "visits": 2935623,
+   "maxPlayers": 20,
+   "created": "2026-11-25T01:53:13.729Z",
+   "updated": "2026-12-18T22:10:04.355Z",
+   "studioAccessToApisAllowed": false,
+   "createVipServersAllowed": false,
+   "universeAvatarType": "MorphToR15",
+   "genre": "All",
+   "genre_l1": "Survival",
+   "genre_l2": "Escape",
+   "untranslated_genre_l1": "survival",
+   "isAllGenre": true,
+   "isFavoritedByUser": false,
+   "favoritedCount": 108190,
+   "canonicalUrlPath": "/games/107284518205215/IT-HELPS-YOU-CLEAN",
+   "isContentRestricted": false,
+   "isOfficiallyLicensed": false,
+   "isCommunityLicensed": false
+  }
+ ]
+}

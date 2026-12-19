@@ -1,0 +1,50 @@
+{
+ "previousPageCursor": null,
+ "nextPageCursor": null,
+ "data": [
+  {
+   "id": 830023267805746,
+   "name": "You stayed",
+   "description": "You stayed in the house. One of two endings.",
+   "displayName": "You stayed",
+   "displayDescription": "You stayed in the house. One of two endings.",
+   "enabled": true,
+   "iconImageId": 94269243139771,
+   "displayIconImageId": 94269243139771,
+   "created": "2026-12-09T06:41:08.715+00:00",
+   "updated": "2026-12-09T06:41:08.715+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 13798,
+    "awardedCount": 155116,
+    "winRatePercentage": 0.209
+   },
+   "awardingUniverse": {
+    "id": 10778936476,
+    "name": "IT HELPS YOU CLEAN",
+    "rootPlaceId": 107284518205215
+   }
+  },
+  {
+   "id": 3049151620929959,
+   "name": "You woke up",
+   "description": "You let go and woke up. One of two endings.",
+   "displayName": "You woke up",
+   "displayDescription": "You let go and woke up. One of two endings.",
+   "enabled": true,
+   "iconImageId": 119687022718622,
+   "displayIconImageId": 119687022718622,
+   "created": "2026-12-09T06:41:19.593+00:00",
+   "updated": "2026-12-09T06:41:19.593+00:00",
+   "statistics": {
+    "pastDayAwardedCount": 20829,
+    "awardedCount": 238340,
+    "winRatePercentage": 0.315
+   },
+   "awardingUniverse": {
+    "id": 10778936476,
+    "name": "IT HELPS YOU CLEAN",
+    "rootPlaceId": 107284518205215
+   }
+  }
+ ]
+}

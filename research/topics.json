@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Codes",
+    "topic": "Active Codes & Redemption",
+    "url": "/codes/"
+  },
+  {
+    "category": "Walkthrough",
+    "topic": "0% to 100% Walkthrough",
+    "url": "/walkthrough/"
+  },
+  {
+    "category": "Endings",
+    "topic": "Both Endings & Badges",
+    "url": "/endings/"
+  },
+  {
+    "category": "Entities",
+    "topic": "Monsters, Entities & Allies",
+    "url": "/monsters/"
+  },
+  {
+    "category": "Rooms",
+    "topic": "All 12 Rooms & Unlock Order",
+    "url": "/rooms/"
+  },
+  {
+    "category": "Gear",
+    "topic": "Vacuums, Hoovers & Shop Upgrades",
+    "url": "/vacuums-and-upgrades/"
+  },
+  {
+    "category": "Monetization",
+    "topic": "Official Game Passes",
+    "url": "/game-passes/"
+  },
+  {
+    "category": "Mechanics",
+    "topic": "Controls, Hungry Machine Puzzles & Healing",
+    "url": "/controls-and-puzzles/"
+  }
+]

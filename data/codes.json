@@ -1,0 +1,17 @@
+{
+  "checked": "2026-12-18",
+  "items": [
+    {
+      "code": "INK",
+      "reward": "300 Bows",
+      "status": "active",
+      "added": "2026-12-16"
+    },
+    {
+      "code": "LEO",
+      "reward": "1 Vacuum Cleaner and 100 Bows",
+      "status": "active",
+      "added": "2026-12-16"
+    }
+  ]
+}
